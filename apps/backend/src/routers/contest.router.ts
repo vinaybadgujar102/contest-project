@@ -7,7 +7,7 @@ import {
   createDsaProblemSchema,
   type CreateDsaProblemInput,
 } from "@repo/schema";
-import { prisma } from "../db/prisma";
+import { prisma } from "@repo/db";
 import { NotFoundError } from "../utils/app.error";
 import { successResponse } from "../utils/response.utils";
 import { StatusCodes } from "http-status-codes";

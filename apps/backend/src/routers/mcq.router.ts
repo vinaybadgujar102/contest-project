@@ -7,7 +7,7 @@ import {
   type CreateMcqInput,
   type submitMcqInput,
 } from "@repo/schema";
-import { prisma } from "../db/prisma";
+import { prisma } from "@repo/db";
 import {
   BadRequestError,
   ForbiddenError,
