@@ -14,7 +14,7 @@ export class ContestRepository {
       data: {
         title: data.title,
         description: data.description,
-        startTime: data.startTime,
+        sta1rtTime: data.startTime,
         endTime: data.endTime,
         creatorId: data.creatorId,
       },

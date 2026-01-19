@@ -1,4 +1,4 @@
-import { prisma } from "../db/prisma";
+import { prisma } from "@repo/db";
 import type { UserRoleType } from "@repo/type";
 
 type UserPersistenceInput = {
